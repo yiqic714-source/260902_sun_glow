@@ -1,0 +1,30 @@
+# Python and local environments
+__pycache__/
+*.py[cod]
+.venv/
+.env
+.env.*
+!.env.example
+
+# Local data, exports, and experiment artifacts
+*.csv
+*.csv.bak
+*.jsonl
+*.joblib
+*.safetensors
+*.zip
+/filter/preprocess/results/
+/filter/model/embedding/encoder/
+/filter/model/embedding/local_deps/
+/filter/model/routing_v2/
+/filter/model/routing_cv/
+/filter/model/evaluation.json
+/filter/model/first_evaluation.json
+/filter/model/fresh_evaluation.json
+/filter/model/regression_evaluation.json
+/filter/model/embedding/comparison.json
+/filter/teacher/teacher_review_report.md
+/filter/teacher/*.bak
+
+# Public administrative aliases used by the preprocessing script
+!/filter/preprocess/data/country_aliases.csv

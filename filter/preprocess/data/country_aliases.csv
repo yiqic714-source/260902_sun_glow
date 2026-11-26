@@ -1,0 +1,1227 @@
+alias,country_code
+Afghanistan,AF
+Albania,AL
+Algeria,DZ
+American,US
+American Samoa,AS
+Andorra,AD
+Angola,AO
+Anguilla,AI
+Antarctica,AQ
+Antigua and Barbuda,AG
+Arab Republic of Egypt,EG
+Argentina,AR
+Argentine Republic,AR
+Armenia,AM
+Aruba,AW
+Australia,AU
+Austria,AT
+Azerbaijan,AZ
+Bahamas,BS
+Bahrain,BH
+Bangladesh,BD
+Barbados,BB
+Belarus,BY
+Belgium,BE
+Belize,BZ
+Bermuda,BM
+Bhutan,BT
+Bolivarian Republic of Venezuela,VE
+Bolivia,BO
+"Bolivia, Plurinational State of",BO
+"Bonaire, Sint Eustatius and Saba",BQ
+Bosnia and Herzegovina,BA
+Botswana,BW
+Bouvet Island,BV
+Brazil,BR
+British Indian Ocean Territory,IO
+British Virgin Islands,VG
+Brunei Darussalam,BN
+Bulgaria,BG
+Burkina Faso,BF
+Burundi,BI
+Cabo Verde,CV
+Cambodia,KH
+Cameroon,CM
+Canada,CA
+Cayman Islands,KY
+Central African Republic,CF
+Chile,CL
+China,CN
+Christmas Island,CX
+Cocos (Keeling) Islands,CC
+Colombia,CO
+Commonwealth of Dominica,DM
+Commonwealth of the Bahamas,BS
+Commonwealth of the Northern Mariana Islands,MP
+Comoros,KM
+"Congo, The Democratic Republic of the",CD
+Cook Islands,CK
+Costa Rica,CR
+Croatia,HR
+Cuba,CU
+Curaçao,CW
+Cyprus,CY
+Czech Republic,CZ
+Czechia,CZ
+Côte d'Ivoire,CI
+Democratic People's Republic of Korea,KP
+Democratic Republic of Sao Tome and Principe,ST
+Democratic Republic of Timor-Leste,TL
+Democratic Socialist Republic of Sri Lanka,LK
+Denmark,DK
+Djibouti,DJ
+Dominican Republic,DO
+Eastern Republic of Uruguay,UY
+Ecuador,EC
+Egypt,EG
+El Salvador,SV
+Equatorial Guinea,GQ
+Eritrea,ER
+Estonia,EE
+Ethiopia,ET
+Falkland Islands (Malvinas),FK
+Faroe Islands,FO
+Federal Democratic Republic of Ethiopia,ET
+Federal Democratic Republic of Nepal,NP
+Federal Republic of Germany,DE
+Federal Republic of Nigeria,NG
+Federal Republic of Somalia,SO
+Federated States of Micronesia,FM
+Federative Republic of Brazil,BR
+Fiji,FJ
+Finland,FI
+France,FR
+French Guiana,GF
+French Polynesia,PF
+French Republic,FR
+French Southern Territories,TF
+Gabon,GA
+Gabonese Republic,GA
+Gambia,GM
+Germany,DE
+Ghana,GH
+Gibraltar,GI
+Grand Duchy of Luxembourg,LU
+Great Britain,GB
+Greece,GR
+Greenland,GL
+Grenada,GD
+Guadeloupe,GP
+Guam,GU
+Guatemala,GT
+Guernsey,GG
+Guinea-Bissau,GW
+Guyana,GY
+Haiti,HT
+Hashemite Kingdom of Jordan,JO
+Heard Island and McDonald Islands,HM
+Hellenic Republic,GR
+Holy See (Vatican City State),VA
+Honduras,HN
+Hong Kong,HK
+Hong Kong Special Administrative Region of China,HK
+Hungary,HU
+Iceland,IS
+Independent State of Papua New Guinea,PG
+Independent State of Samoa,WS
+India,IN
+Indonesia,ID
+"Iran, Islamic Republic of",IR
+Iraq,IQ
+Ireland,IE
+Islamic Republic of Afghanistan,AF
+Islamic Republic of Iran,IR
+Islamic Republic of Mauritania,MR
+Islamic Republic of Pakistan,PK
+Islamic Republic of the Gambia,GM
+Isle of Man,IM
+Israel,IL
+Italian Republic,IT
+Italy,IT
+Jamaica,JM
+Japan,JP
+Kazakhstan,KZ
+Kenya,KE
+Kingdom of Bahrain,BH
+Kingdom of Belgium,BE
+Kingdom of Bhutan,BT
+Kingdom of Cambodia,KH
+Kingdom of Denmark,DK
+Kingdom of Lesotho,LS
+Kingdom of Morocco,MA
+Kingdom of Norway,NO
+Kingdom of Saudi Arabia,SA
+Kingdom of Spain,ES
+Kingdom of Swaziland,SZ
+Kingdom of Sweden,SE
+Kingdom of Thailand,TH
+Kingdom of Tonga,TO
+Kingdom of the Netherlands,NL
+Kiribati,KI
+"Korea, Democratic People's Republic of",KP
+"Korea, Republic of",KR
+Kuwait,KW
+Kyrgyz Republic,KG
+Kyrgyzstan,KG
+Lao People's Democratic Republic,LA
+Latvia,LV
+Lebanese Republic,LB
+Lebanon,LB
+Lesotho,LS
+Liberia,LR
+Libya,LY
+Liechtenstein,LI
+Lithuania,LT
+Luxembourg,LU
+Macao,MO
+Macao Special Administrative Region of China,MO
+"Macedonia, Republic of",MK
+Madagascar,MG
+Malawi,MW
+Malaysia,MY
+Maldives,MV
+Malta,MT
+Marshall Islands,MH
+Martinique,MQ
+Mauritania,MR
+Mauritius,MU
+Mayotte,YT
+Mexico,MX
+"Micronesia, Federated States of",FM
+Moldova,MD
+"Moldova, Republic of",MD
+Monaco,MC
+Mongolia,MN
+Montenegro,ME
+Montserrat,MS
+Morocco,MA
+Mozambique,MZ
+Myanmar,MM
+Namibia,NA
+Nauru,NR
+Nepal,NP
+Netherlands,NL
+New Caledonia,NC
+New Zealand,NZ
+Nicaragua,NI
+Niger,NE
+Nigeria,NG
+Norfolk Island,NF
+Northern Mariana Islands,MP
+Norway,NO
+Oman,OM
+Pakistan,PK
+Palau,PW
+"Palestine, State of",PS
+Panama,PA
+Papua New Guinea,PG
+Paraguay,PY
+People's Democratic Republic of Algeria,DZ
+People's Republic of Bangladesh,BD
+People's Republic of China,CN
+Peru,PE
+Philippines,PH
+Pitcairn,PN
+Plurinational State of Bolivia,BO
+Poland,PL
+Portugal,PT
+Portuguese Republic,PT
+Principality of Andorra,AD
+Principality of Liechtenstein,LI
+Principality of Monaco,MC
+Puerto Rico,PR
+Qatar,QA
+Republic of Albania,AL
+Republic of Angola,AO
+Republic of Armenia,AM
+Republic of Austria,AT
+Republic of Azerbaijan,AZ
+Republic of Belarus,BY
+Republic of Benin,BJ
+Republic of Bosnia and Herzegovina,BA
+Republic of Botswana,BW
+Republic of Bulgaria,BG
+Republic of Burundi,BI
+Republic of Cabo Verde,CV
+Republic of Cameroon,CM
+Republic of Chad,TD
+Republic of Chile,CL
+Republic of Colombia,CO
+Republic of Costa Rica,CR
+Republic of Croatia,HR
+Republic of Cuba,CU
+Republic of Cyprus,CY
+Republic of Côte d'Ivoire,CI
+Republic of Djibouti,DJ
+Republic of Ecuador,EC
+Republic of El Salvador,SV
+Republic of Equatorial Guinea,GQ
+Republic of Estonia,EE
+Republic of Fiji,FJ
+Republic of Finland,FI
+Republic of Ghana,GH
+Republic of Guatemala,GT
+Republic of Guinea,GN
+Republic of Guinea-Bissau,GW
+Republic of Guyana,GY
+Republic of Haiti,HT
+Republic of Honduras,HN
+Republic of Iceland,IS
+Republic of India,IN
+Republic of Indonesia,ID
+Republic of Iraq,IQ
+Republic of Kazakhstan,KZ
+Republic of Kenya,KE
+Republic of Kiribati,KI
+Republic of Latvia,LV
+Republic of Liberia,LR
+Republic of Lithuania,LT
+Republic of Madagascar,MG
+Republic of Malawi,MW
+Republic of Maldives,MV
+Republic of Mali,ML
+Republic of Malta,MT
+Republic of Mauritius,MU
+Republic of Moldova,MD
+Republic of Mozambique,MZ
+Republic of Myanmar,MM
+Republic of Namibia,NA
+Republic of Nauru,NR
+Republic of Nicaragua,NI
+Republic of Palau,PW
+Republic of Panama,PA
+Republic of Paraguay,PY
+Republic of Peru,PE
+Republic of Poland,PL
+Republic of San Marino,SM
+Republic of Senegal,SN
+Republic of Serbia,RS
+Republic of Seychelles,SC
+Republic of Sierra Leone,SL
+Republic of Singapore,SG
+Republic of Slovenia,SI
+Republic of South Africa,ZA
+Republic of South Sudan,SS
+Republic of Suriname,SR
+Republic of Tajikistan,TJ
+Republic of Trinidad and Tobago,TT
+Republic of Tunisia,TN
+Republic of Turkey,TR
+Republic of Uganda,UG
+Republic of Uzbekistan,UZ
+Republic of Vanuatu,VU
+Republic of Yemen,YE
+Republic of Zambia,ZM
+Republic of Zimbabwe,ZW
+Republic of the Congo,CG
+Republic of the Marshall Islands,MH
+Republic of the Niger,NE
+Republic of the Philippines,PH
+Republic of the Sudan,SD
+Romania,RO
+Russian Federation,RU
+Rwanda,RW
+Rwandese Republic,RW
+Réunion,RE
+Saint Barthélemy,BL
+"Saint Helena, Ascension and Tristan da Cunha",SH
+Saint Kitts and Nevis,KN
+Saint Lucia,LC
+Saint Martin (French part),MF
+Saint Pierre and Miquelon,PM
+Saint Vincent and the Grenadines,VC
+Samoa,WS
+San Marino,SM
+Sao Tome and Principe,ST
+Saudi Arabia,SA
+Senegal,SN
+Serbia,RS
+Seychelles,SC
+Sierra Leone,SL
+Singapore,SG
+Sint Maarten (Dutch part),SX
+Slovak Republic,SK
+Slovakia,SK
+Slovenia,SI
+Socialist Republic of Viet Nam,VN
+Solomon Islands,SB
+Somalia,SO
+South Africa,ZA
+South Georgia and the South Sandwich Islands,GS
+South Sudan,SS
+Spain,ES
+Sri Lanka,LK
+State of Israel,IL
+State of Kuwait,KW
+State of Qatar,QA
+Sudan,SD
+Sultanate of Oman,OM
+Suriname,SR
+Svalbard and Jan Mayen,SJ
+Swaziland,SZ
+Sweden,SE
+Swiss Confederation,CH
+Switzerland,CH
+Syrian Arab Republic,SY
+Taiwan,TW
+"Taiwan, Province of China",TW
+Tajikistan,TJ
+Tanzania,TZ
+"Tanzania, United Republic of",TZ
+Thailand,TH
+The Former Yugoslav Republic of Macedonia,MK
+Timor-Leste,TL
+Togo,TG
+Togolese Republic,TG
+Tokelau,TK
+Tonga,TO
+Trinidad and Tobago,TT
+Tunisia,TN
+Turkey,TR
+Turkmenistan,TM
+Turks and Caicos Islands,TC
+Tuvalu,TV
+U.K.,GB
+U.S.A.,US
+UK,GB
+US,US
+USA,US
+Uganda,UG
+Ukraine,UA
+Union of the Comoros,KM
+United Arab Emirates,AE
+United Kingdom,GB
+United Kingdom of Great Britain and Northern Ireland,GB
+United Mexican States,MX
+United Republic of Tanzania,TZ
+United States,US
+United States Minor Outlying Islands,UM
+United States of America,US
+Uruguay,UY
+Uzbekistan,UZ
+Vanuatu,VU
+Venezuela,VE
+"Venezuela, Bolivarian Republic of",VE
+Viet Nam,VN
+Vietnam,VN
+Virgin Islands of the United States,VI
+"Virgin Islands, British",VG
+"Virgin Islands, U.S.",VI
+Wallis and Futuna,WF
+Western Sahara,EH
+Yemen,YE
+Zambia,ZM
+Zimbabwe,ZW
+the State of Eritrea,ER
+the State of Palestine,PS
+Åland Islands,AX
+不丹,BT
+不丹王国,BT
+不丹王國,BT
+东帝汶,TL
+东帝汶民主共和国,TL
+中华人民共和国,CN
+中国,CN
+中国内地,CN
+中国台湾,TW
+中国台湾省,TW
+中国大陆,CN
+中国澳门,MO
+中国澳门特别行政区,MO
+中国香港,HK
+中国香港特别行政区,HK
+中國,CN
+中國台灣,TW
+中國澳門特別行政區,MO
+中國臺灣,TW
+中國香港特別行政區,HK
+中華人民共和國,CN
+中華民國,TW
+中非,CF
+中非共和國,CF
+丹麥,DK
+丹麥王國,DK
+丹麦,DK
+丹麦王国,DK
+乌克兰,UA
+乌兹别克斯坦,UZ
+乌兹别克斯坦共和国,UZ
+乌干达,UG
+乌干达共和国,UG
+乌拉圭,UY
+乌拉圭东岸共和国,UY
+乍得,TD
+乍得共和国,TD
+也门,YE
+也门共和国,YE
+亚美尼亚,AM
+亚美尼亚共和国,AM
+亞塞拜然,AZ
+亞塞拜然共和國,AZ
+亞美尼亞,AM
+亞美尼亞共和國,AM
+以色列,IL
+以色列国,IL
+以色列國,IL
+伊拉克,IQ
+伊拉克共和国,IQ
+伊拉克共和國,IQ
+伊斯蘭甘比亞共和國,GM
+伊朗,IR
+伊朗伊斯兰共和国,IR
+伊朗伊斯蘭共和國,IR
+伯利兹,BZ
+俄罗斯,RU
+俄罗斯联邦,RU
+俄羅斯聯邦,RU
+保加利亚,BG
+保加利亚共和国,BG
+保加利亞,BG
+保加利亞共和國,BG
+克罗地亚,HR
+克罗地亚共和国,HR
+克羅埃西亞,HR
+克羅埃西亞共和國,HR
+关岛,GU
+冈比亚,GM
+冰岛,IS
+冰岛共和国,IS
+冰島,IS
+冰島共和國,IS
+冷岸群島及央棉,SJ
+几内亚,GN
+几内亚共和国,GN
+几内亚比绍,GW
+几内亚比绍共和国,GW
+列支敦士登,LI
+列支敦士登公国,LI
+列支敦斯登,LI
+列支敦斯登侯國,LI
+刚果,CG
+刚果共和国,CG
+刚果民主共和国,CD
+利比亚,LY
+利比亞,LY
+利比里亚,LR
+利比里亚共和国,LR
+前南斯拉夫的马其顿共和国,MK
+剛果,CG
+剛果共和國,CG
+剛果民主共和國,CD
+加彭,GA
+加彭共和國,GA
+加拿大,CA
+加纳,GH
+加纳共和国,GH
+加蓬,GA
+加蓬共和国,GA
+匈牙利,HU
+北韩,KP
+北馬里亞納群島,MP
+北馬里亞納群島國協,MP
+北马里亚纳群岛,MP
+北马里亚纳群岛自由联邦,MP
+千里達及托巴哥,TT
+千里達及托巴哥共和國,TT
+南乔治亚岛和南桑德韦奇岛,GS
+南喬治亞及南三明治群島,GS
+南极洲,AQ
+南極洲,AQ
+南苏丹,SS
+南苏丹共和国,SS
+南蘇丹,SS
+南蘇丹共和國,SS
+南非,ZA
+南非共和国,ZA
+南非共和國,ZA
+南韩,KR
+博兹瓦那,BW
+博兹瓦那共和国,BW
+博奈尔、圣尤斯特歇斯岛和萨巴,BQ
+卡塔尔,QA
+卡塔尔国,QA
+卡達,QA
+卡達國,QA
+卢旺达,RW
+卢旺达共和国,RW
+卢森堡,LU
+卢森堡大公国,LU
+印尼,ID
+印度,IN
+印度共和国,IN
+印度共和國,IN
+印度尼西亚,ID
+印度尼西亚共和国,ID
+印度尼西亞,ID
+印度尼西亞共和國,ID
+厄利垂亞,ER
+厄利垂亞國,ER
+厄瓜多,EC
+厄瓜多共和國,EC
+厄瓜多尔,EC
+厄瓜多尔共和国,EC
+厄立特里亚,ER
+厄立特里亚国,ER
+叙利亚,SY
+古巴,CU
+古巴共和国,CU
+古巴共和國,CU
+古拉索,CW
+台湾,TW
+史瓦濟蘭,SZ
+史瓦濟蘭王國,SZ
+吉尔吉斯共和国,KG
+吉尔吉斯坦,KG
+吉布地,DJ
+吉布地共和國,DJ
+吉布提,DJ
+吉布提共和国,DJ
+吉爾吉斯,KG
+吉爾吉斯共和國,KG
+吉里巴斯,KI
+吉里巴斯共和國,KI
+吐瓦魯,TV
+哈萨克斯坦,KZ
+哈萨克斯坦共和国,KZ
+哈薩克,KZ
+哈薩克共和國,KZ
+哥伦比亚,CO
+哥伦比亚共和国,CO
+哥倫比亞,CO
+哥倫比亞共和國,CO
+哥斯大黎加,CR
+哥斯大黎加共和國,CR
+哥斯达黎加,CR
+哥斯达黎加共和国,CR
+喀麥隆,CM
+喀麥隆共和國,CM
+喀麦隆,CM
+喀麦隆共和国,CM
+喬治亞,GE
+图瓦鲁,TV
+土克凱可群島,TC
+土库曼斯坦,TM
+土庫曼,TM
+土耳其,TR
+土耳其共和国,TR
+土耳其共和國,TR
+圣基茨和尼维斯,KN
+圣多美和普林西比,ST
+圣多美和普林西比民主共和国,ST
+圣巴泰勒米岛,BL
+圣文森特和格林纳丁斯,VC
+圣皮埃尔和密克隆,PM
+圣诞岛,CX
+圣赫勒拿-阿森松-特里斯坦达库尼亚,SH
+圣路西亚,LC
+圣马力诺,SM
+圣马力诺共和国,SM
+圭亚那,GY
+圭亚那共和国,GY
+坦尚尼亞,TZ
+坦尚尼亞聯合共和國,TZ
+坦桑尼亚,TZ
+坦桑尼亚联合共和国,TZ
+埃及,EG
+埃及阿拉伯共和國,EG
+埃塞俄比亚,ET
+埃塞俄比亚联邦民主共和国,ET
+基里巴斯,KI
+基里巴斯共和国,KI
+塔吉克,TJ
+塔吉克共和國,TJ
+塔吉克斯坦,TJ
+塔吉克斯坦共和国,TJ
+塞內加爾,SN
+塞內加爾共和國,SN
+塞内加尔,SN
+塞内加尔共和国,SN
+塞尔维亚,RS
+塞尔维亚共和国,RS
+塞席爾,SC
+塞席爾共和國,SC
+塞拉利昂,SL
+塞拉利昂共和国,SL
+塞浦路斯,CY
+塞浦路斯共和国,CY
+塞爾維亞,RS
+塞爾維亞共和國,RS
+塞舌尔,SC
+塞舌尔共和国,SC
+墨西哥,MX
+墨西哥合众国,MX
+墨西哥合眾國,MX
+多哥,TG
+多哥共和国,TG
+多哥共和國,TG
+多明尼加共和國,DO
+多米尼克,DM
+多米尼克國協,DM
+多米尼加共和国,DO
+大不列顛及北愛爾蘭聯合王國,GB
+大不列颠及北爱尔兰联合王国,GB
+大陆,CN
+大韓民國,KR
+奈及利亞,NG
+奈及利亞聯邦共和國,NG
+奥兰群岛,AX
+奥地利,AT
+奥地利共和国,AT
+奧地利,AT
+奧地利共和國,AT
+奧蘭群島,AX
+委內瑞拉,VE
+委內瑞拉玻利瓦爾共和國,VE
+委内瑞拉,VE
+委内瑞拉玻利瓦尔共和国,VE
+孟加拉,BD
+孟加拉人民共和国,BD
+孟加拉人民共和國,BD
+安哥拉,AO
+安哥拉共和国,AO
+安哥拉共和國,AO
+安圭拉,AI
+安地卡及巴布達,AG
+安提瓜和巴布达,AG
+安道尔,AD
+安道尔公国,AD
+安道爾,AD
+安道爾侯國,AD
+宏都拉斯,HN
+宏都拉斯共和國,HN
+密克罗尼西亚,FM
+密克罗尼西亚联邦,FM
+密克羅尼西亞聯邦,FM
+寮人民民主共和國,LA
+尚比亞,ZM
+尚比亞共和國,ZM
+尼加拉瓜,NI
+尼加拉瓜共和国,NI
+尼加拉瓜共和國,NI
+尼日,NE
+尼日共和國,NE
+尼日利亚,NG
+尼日利亚联邦共和国,NG
+尼日尔,NE
+尼日尔共和国,NE
+尼泊尔,NP
+尼泊尔联邦民主共和国,NP
+尼泊爾,NP
+尼泊爾聯邦民主共和國,NP
+巴勒斯坦,PS
+巴勒斯坦国,PS
+巴勒斯坦國,PS
+巴哈馬,BS
+巴哈馬國協,BS
+巴哈马,BS
+巴哈马国,BS
+巴基斯坦,PK
+巴基斯坦伊斯兰共和国,PK
+巴基斯坦伊斯蘭共和國,PK
+巴巴多斯,BB
+巴布亚新几内亚,PG
+巴布亚新几内亚独立国,PG
+巴布亞紐幾內亞,PG
+巴布亞紐幾內亞獨立國,PG
+巴拉圭,PY
+巴拉圭共和国,PY
+巴拉圭共和國,PY
+巴拿馬,PA
+巴拿馬共和國,PA
+巴拿马,PA
+巴拿马共和国,PA
+巴林,BH
+巴林王国,BH
+巴林王國,BH
+巴西,BR
+巴西联邦共和国,BR
+巴西聯邦共和國,BR
+巴貝多,BB
+布吉納法索,BF
+布基纳法索,BF
+布威島,BV
+布维群岛,BV
+布隆迪,BI
+布隆迪共和国,BI
+希腊,GR
+希腊共和国,GR
+希臘,GR
+希臘共和國,GR
+帕劳,PW
+帕劳共和国,PW
+帛琉,PW
+帛琉共和國,PW
+幾內亞,GN
+幾內亞共和國,GN
+幾內亞比索,GW
+幾內亞比索共和國,GW
+库克群岛,CK
+库拉索,CW
+庫克群島,CK
+开曼群岛,KY
+德国,DE
+德國,DE
+德意志联邦共和国,DE
+德意志聯邦共和國,DE
+意大利,IT
+意大利共和国,IT
+愛沙尼亞,EE
+愛沙尼亞共和國,EE
+愛爾蘭,IE
+所罗门群岛,SB
+托克劳群岛,TK
+托克勞,TK
+拉脫維亞,LV
+拉脫維亞共和國,LV
+拉脱维亚,LV
+拉脱维亚共和国,LV
+挪威,NO
+挪威王国,NO
+挪威王國,NO
+捷克,CZ
+捷克共和国,CZ
+捷克共和國,CZ
+摩尔多瓦,MD
+摩尔多瓦共和国,MD
+摩洛哥,MA
+摩洛哥王国,MA
+摩洛哥王國,MA
+摩爾多瓦,MD
+摩爾多瓦共和國,MD
+摩納哥,MC
+摩納哥侯國,MC
+摩纳哥,MC
+摩纳哥公国,MC
+敘利亞阿拉伯共和國,SY
+教廷 (梵蒂岡城市國),VA
+文莱,BN
+斐济,FJ
+斐济共和国,FJ
+斐濟,FJ
+斐濟共和國,FJ
+斯威士兰,SZ
+斯威士兰王国,SZ
+斯洛伐克,SK
+斯洛伐克共和国,SK
+斯洛伐克共和國,SK
+斯洛文尼亚,SI
+斯洛文尼亚共和国,SI
+斯洛維尼亞,SI
+斯洛維尼亞共和國,SI
+斯瓦尔巴特和扬马延岛,SJ
+斯里兰卡,LK
+斯里兰卡民主社会主义共和国,LK
+斯里蘭卡,LK
+斯里蘭卡民主社會主義共和國,LK
+新加坡,SG
+新加坡共和国,SG
+新加坡共和國,SG
+新喀里多尼亚,NC
+新喀里多尼亞,NC
+新西兰,NZ
+新西蘭,NZ
+日本,JP
+智利,CL
+智利共和国,CL
+智利共和國,CL
+曼岛,IM
+曼島,IM
+朝鮮民主主義人民共和國,KP
+朝鲜,KP
+朝鲜人民民主共和国,KP
+東加,TO
+東加王國,TO
+東帝汶,TL
+東帝汶民主共和國,TL
+查德,TD
+查德共和國,TD
+柬埔塞,KH
+柬埔塞王国,KH
+柬埔寨,KH
+柬埔寨王國,KH
+根息島,GG
+根西岛,GG
+格林纳达,GD
+格瑞那達,GD
+格陵兰,GL
+格陵蘭,GL
+格鲁吉亚,GE
+梵地冈,VA
+模里西斯,MU
+模里西斯共和國,MU
+比利时,BE
+比利时王国,BE
+比利時,BE
+比利時王國,BE
+毛里塔尼亚,MR
+毛里塔尼亚伊斯兰共和国,MR
+毛里求斯,MU
+毛里求斯共和国,MU
+汤加,TO
+汤加王国,TO
+汶萊,BN
+沃里斯及伏塔那群島,WF
+沙烏地阿拉伯,SA
+沙烏地阿拉伯王國,SA
+沙特,SA
+沙特阿拉伯,SA
+沙特阿拉伯王国,SA
+法兰西共和国,FR
+法国,FR
+法國,FR
+法属南半球领地,TF
+法属圣马丁,MF
+法属圭亚那,GF
+法属玻利尼西亚,PF
+法屬南部領地,TF
+法屬玻里尼西亞,PF
+法屬蓋亞那,GF
+法罗群岛,FO
+法羅群島,FO
+法蘭西共和國,FR
+波內赫、聖尤斯特歇斯及薩巴,BQ
+波兰,PL
+波兰共和国,PL
+波利维亚,BO
+波士尼亞及赫塞哥維納,BA
+波士尼亞及赫塞哥維納共和國,BA
+波多黎各,PR
+波斯尼亚和黑塞哥维那,BA
+波斯尼亚和黑塞哥维那共和国,BA
+波札那,BW
+波札那共和國,BW
+波蘭,PL
+波蘭共和國,PL
+泰国,TH
+泰國,TH
+泰王国,TH
+泰王國,TH
+泽西岛,JE
+津巴布韦,ZW
+津巴布韦共和国,ZW
+洪都拉斯,HN
+洪都拉斯共和国,HN
+海地,HT
+海地共和国,HT
+海地共和國,HT
+澤西島,JE
+澳大利亚,AU
+澳大利亞,AU
+澳門,MO
+澳门,MO
+澳门特别行政区,MO
+烏克蘭,UA
+烏干達,UG
+烏干達共和國,UG
+烏拉圭,UY
+烏拉圭東共和國,UY
+烏茲別克,UZ
+烏茲別克共和國,UZ
+爱尔兰,IE
+爱沙尼亚,EE
+爱沙尼亚共和国,EE
+牙买加,JM
+牙買加,JM
+特克斯和凯科斯群岛,TC
+特里尼达和多巴哥,TT
+特里尼达和多巴哥共和国,TT
+獅子山,SL
+獅子山共和國,SL
+玻利維亞,BO
+玻利維亞多民族國,BO
+玻利维亚共和国,BO
+瑙鲁,NR
+瑙鲁共和国,NR
+瑞典,SE
+瑞典王国,SE
+瑞典王國,SE
+瑞士,CH
+瑞士联邦,CH
+瑞士邦聯,CH
+瓜地洛普,GP
+瓜地馬拉,GT
+瓜地馬拉共和國,GT
+瓜地马拉,GT
+瓜地马拉共和国,GT
+瓜德罗普,GP
+瓦利斯和富图纳,WF
+瓦努阿图,VU
+瓦努阿图共和国,VU
+甘比亞,GM
+留尼旺島,RE
+留尼汪,RE
+白俄罗斯,BY
+白俄罗斯共和国,BY
+白俄羅斯,BY
+白俄羅斯共和國,BY
+百慕大,BM
+百慕達,BM
+皮特克恩,PN
+皮特肯島,PN
+盧安達,RW
+盧安達共和國,RW
+盧森堡,LU
+盧森堡大公國,LU
+直布罗陀,GI
+直布羅陀,GI
+祕魯,PE
+祕魯共和國,PE
+福克兰群岛(马尔维纳斯),FK
+福克蘭群島 (馬維娜斯),FK
+科威特,KW
+科威特国,KW
+科威特國,KW
+科摩罗,KM
+科摩罗联邦,KM
+科特迪瓦,CI
+科特迪瓦共和国,CI
+科科斯 (基林) 群島,CC
+科科斯群岛,CC
+秘鲁,PE
+秘鲁共和国,PE
+突尼斯,TN
+突尼斯共和国,TN
+突尼西亞,TN
+突尼西亞共和國,TN
+立陶宛,LT
+立陶宛共和国,LT
+立陶宛共和國,LT
+米尼克共和国,DM
+約旦,JO
+約旦哈什米王國,JO
+納米比亞,NA
+納米比亞共和國,NA
+紐埃,NU
+紐西蘭,NZ
+索羅門群島,SB
+索馬利亞,SO
+索馬利亞聯邦共和國,SO
+索马里,SO
+索马里联邦共和国,SO
+維德角,CV
+維德角共和國,CV
+緬甸,MM
+緬甸共和國,MM
+约旦,JO
+约旦哈希姆王国,JO
+纳米比亚,NA
+纳米比亚共和国,NA
+纽埃,NU
+纽西兰,NZ
+缅甸,MM
+缅甸联邦共和国,MM
+罗马尼亚,RO
+羅馬尼亞,RO
+美利坚合众国,US
+美利堅合眾國,US
+美国,US
+美国本土外小岛屿,UM
+美國,US
+美属维京群岛,VI
+美属萨摩亚,AS
+美屬維京群島,VI
+美屬薩摩亞,AS
+美屬邊疆群島,UM
+義大利,IT
+義大利共和國,IT
+老挝,LA
+老挝人民民主共和国,LA
+聖克里斯多福及尼維斯,KN
+聖多美及普林西比,ST
+聖多美及普林西比民主共和國,ST
+聖巴瑟米,BL
+聖文森及格瑞納丁,VC
+聖皮耶及密克隆群島,PM
+聖誕島,CX
+聖赫倫那島、阿森松島及崔斯坦達庫尼亞群島,SH
+聖露西亞,LC
+聖馬丁 (法屬),MF
+聖馬丁 (荷屬),SX
+聖馬利諾,SM
+聖馬利諾共和國,SM
+肯亞,KE
+肯亞共和國,KE
+肯尼亚,KE
+肯尼亚共和国,KE
+臺灣,TW
+芬兰,FI
+芬兰共和国,FI
+芬蘭,FI
+芬蘭共和國,FI
+苏丹,SD
+苏丹共和国,SD
+苏里南,SR
+苏里南共和国,SR
+英国,GB
+英國,GB
+英属印度洋领地,IO
+英属维京群岛,VG
+英屬印度洋領地,IO
+英屬維京群島,VG
+茅利塔尼亞,MR
+茅利塔尼亞伊斯蘭共和國,MR
+荷兰,NL
+荷兰王国,NL
+荷属圣马丁,SX
+荷蘭,NL
+荷蘭王國,NL
+莫三比克,MZ
+莫三比克共和國,MZ
+莫桑比克,MZ
+莫桑比克共和国,MZ
+莱索托,LS
+莱索托王国,LS
+菲律宾,PH
+菲律宾共和国,PH
+菲律賓,PH
+菲律賓共和國,PH
+萨尔瓦多,SV
+萨尔瓦多共和国,SV
+萨摩亚,WS
+萨摩亚独立国,WS
+萬那杜,VU
+萬那杜共和國,VU
+葉門,YE
+葉門共和國,YE
+葛摩,KM
+葛摩聯邦,KM
+葡萄牙,PT
+葡萄牙共和国,PT
+葡萄牙共和國,PT
+蒙古,MN
+蒙塞拉特岛,MS
+蒙塞拉特島,MS
+蒙特內哥羅,ME
+蒲隆地,BI
+蒲隆地共和國,BI
+蓋亞那,GY
+蓋亞那共和國,GY
+薩摩亞,WS
+薩摩亞獨立國,WS
+薩爾瓦多,SV
+薩爾瓦多共和國,SV
+蘇丹,SD
+蘇丹共和國,SD
+蘇利南,SR
+蘇利南共和國,SR
+衣索比亞,ET
+衣索比亞聯邦民主共和國,ET
+西撒哈拉,EH
+西班牙,ES
+西班牙王国,ES
+西班牙王國,ES
+諾福克島,NF
+諾魯,NR
+諾魯共和國,NR
+诺福克岛,NF
+象牙海岸,CI
+象牙海岸共和國,CI
+貝南,BJ
+貝南共和國,BJ
+貝里斯,BZ
+賴比瑞亞,LR
+賴比瑞亞共和國,LR
+賴索托,LS
+賴索托王國,LS
+賽普勒斯,CY
+賽普勒斯共和國,CY
+贝宁,BJ
+贝宁共和国,BJ
+赞比亚,ZM
+赞比亚共和国,ZM
+赤道几内亚,GQ
+赤道几内亚共和国,GQ
+赤道幾內亞,GQ
+赤道幾內亞共和國,GQ
+赫德岛与麦克唐纳群岛,HM
+赫德島及麥當勞群島,HM
+越南,VN
+越南社会主义共和国,VN
+越南社會主義共和國,VN
+辛巴威,ZW
+辛巴威共和國,ZW
+迦納,GH
+迦納共和國,GH
+迪拜,AE
+開曼群島,KY
+關島,GU
+阿塞拜疆,AZ
+阿塞拜疆共和国,AZ
+阿富汗,AF
+阿富汗伊斯兰共和国,AF
+阿富汗伊斯蘭共和國,AF
+阿尔及利亚,DZ
+阿尔及利亚人民民主共和国,DZ
+阿尔巴尼亚,AL
+阿尔巴尼亚共和国,AL
+阿拉伯埃及共和国,EG
+阿拉伯联合酋长国,AE
+阿拉伯聯合大公國,AE
+阿曼,OM
+阿曼苏丹国,OM
+阿曼蘇丹國,OM
+阿根廷,AR
+阿根廷共和国,AR
+阿根廷共和國,AR
+阿爾及利亞,DZ
+阿爾及利亞人民民主共和國,DZ
+阿爾巴尼亞,AL
+阿爾巴尼亞共和國,AL
+阿联酋,AE
+阿魯巴,AW
+阿鲁巴,AW
+韩国,KR
+香港,HK
+香港特别行政区,HK
+馬丁尼克,MQ
+馬來西亞,MY
+馬其頓共和國,MK
+馬其頓前南斯拉夫共和國,MK
+馬利,ML
+馬利共和國,ML
+馬拉威,MW
+馬拉威共和國,MW
+馬爾他,MT
+馬爾他共和國,MT
+馬爾地夫,MV
+馬爾地夫共和國,MV
+馬約特,YT
+馬紹爾群島,MH
+馬紹爾群島共和國,MH
+馬達加斯加,MG
+馬達加斯加共和國,MG
+马其顿,MK
+马尔他,MT
+马尔他共和国,MT
+马尔代夫,MV
+马尔代夫共和国,MV
+马拉维,MW
+马拉维共和国,MW
+马提尼克,MQ
+马来西亚,MY
+马约特,YT
+马绍尔群岛,MH
+马绍尔群岛共和国,MH
+马达加斯加,MG
+马达加斯加共和国,MG
+马里,ML
+马里共和国,ML
+黎巴嫩,LB
+黎巴嫩共和国,LB
+黎巴嫩共和國,LB
+黑山,ME
+刚果（金）,CD
+刚果（布）,CG
+波黑,BA
+孟加拉国,BD
+博茨瓦纳,BW
+吉尔吉斯斯坦,KG
+玻利维亚,BO
+马耳他,MT
+叙利亚,SY
+阿拉伯联合酋长国,AE
+沙特阿拉伯,SA
+梵蒂冈,VA
+前南马其顿,MK
+帕劳Palau,PW
