@@ -1,0 +1,10 @@
+/图片/
+/image_manifest.csv
+/image_manifest.csv.tmp
+/download_summary.json
+/download_summary.json.tmp
+/download_state.sqlite3*
+/failed_downloads.csv
+/failed_downloads.csv.tmp
+/download.log
+/.download.lock

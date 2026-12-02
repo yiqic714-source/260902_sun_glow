@@ -1,0 +1,4 @@
+astral==3.2
+holidays==0.85
+lunardate==0.2.2
+pypinyin==0.55.0

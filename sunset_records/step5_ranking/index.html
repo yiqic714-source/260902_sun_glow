@@ -1,0 +1,206 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>晚霞图片排序 | Sunset Photo Ranking</title>
+<style>
+:root{color-scheme:dark;background:#151a22;color:#f6f5f2;font:17px system-ui,sans-serif;--text-muted:#bdc5cd;--accent:#ffc39d}
+*{box-sizing:border-box}body{margin:0 auto;max-width:1600px;padding:16px 20px}
+header,footer,.tools{display:flex;align-items:center;justify-content:space-between;gap:10px}
+h1{font-size:1.65rem;margin:0}p{margin:5px 0;line-height:1.45}#progress,#instruction{color:var(--text-muted)}
+.translation{display:block;font-size:.86em;line-height:1.3}
+h1 .translation{margin-top:2px;font-size:.67em;font-weight:500;color:var(--text-muted)}
+#progress{text-align:right}#instruction p[lang="en"]{font-size:.9em}
+#grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin:12px 0}
+.card{background:#202733;border:1px solid #394453;border-radius:9px;overflow:hidden;min-width:0}
+.card.target{outline:2px solid var(--accent)}.card.moving{opacity:.45}
+button{font:inherit;color:inherit;cursor:pointer}.preview{background:#10141b;padding:0;border:none;width:100%;display:block}
+.preview img{width:100%;height:clamp(152px,calc((100dvh - 282px) / 3),260px);object-fit:contain;display:block}
+.tools{padding:6px;gap:7px;justify-content:flex-start}.tools button,footer button,dialog button{border:1px solid #505e70;background:#2a3443;border-radius:5px;padding:6px 10px}
+.tools .handle{cursor:grab;min-width:62px;min-height:48px;font-size:1.3rem;font-weight:650;text-align:center;flex-shrink:0;color:var(--accent)}
+.tools .decision{flex:1;min-width:0;text-align:center}
+button:focus-visible{outline:2px solid var(--accent);outline-offset:1px}
+button:disabled{opacity:.55;cursor:wait}footer{align-items:flex-start}
+.footer-actions{display:flex;justify-content:flex-end;gap:10px;flex-wrap:wrap;margin-left:auto}
+footer button{font-weight:600;padding:10px 15px;max-width:100%}
+#undo:disabled{cursor:default}
+#submit{background:var(--accent);color:#271c16;border-color:var(--accent)}
+#notice{color:var(--text-muted);min-height:1em}#notice.error{color:#ffc1b6}
+dialog{width:min(94vw,1100px);border:1px solid #505e70;border-radius:10px;background:#10141b;padding:10px;text-align:right}
+dialog::backdrop{background:#0a0d12ba}dialog img{display:block;max-width:100%;width:100%;height:75vh;object-fit:contain}
+@media(max-width:760px){body{padding:12px}#grid{grid-template-columns:repeat(2,minmax(0,1fr))}.tools .handle{min-width:54px}.tools .decision{padding:5px}footer{flex-wrap:wrap}}
+</style>
+</head>
+<body>
+<header><h1>晚霞图片排序<span class="translation" lang="en">Sunset Photo Ranking</span></h1><span id="progress"></span></header>
+<div id="instruction">
+  <p>只评天空本身的美感（如色彩、云层和光影），地面、水面、建筑等下垫面不计入。按从左到右、从上到下排列，天空最美的放第 1 张。拖动序号调整顺序。选择「无落日景象/离日落时刻太远/遮挡过多无法排序」会立即补图。可连续点击「撤回上一步」逐步恢复排序、换图或提交。</p>
+  <p lang="en">Judge only the visual beauty of the sky, such as its colors, clouds, and light. Ignore the land, water, buildings, and other foreground surfaces. Place the most beautiful sky first, reading left to right and top to bottom. Drag a number to change the order. Select “No sunset scene / Too far from sunset / Too obscured to rank” to replace a photo. Select “Undo last action” repeatedly to undo reordering, replacements, or submissions.</p>
+</div>
+<main id="grid" aria-label="当前图片排序 / Current photo ranking"></main>
+<footer>
+  <div id="notice" role="status" aria-live="polite"></div>
+  <div class="footer-actions">
+    <button id="undo" type="button" hidden>撤回上一步<span class="translation" lang="en">Undo last action</span></button>
+    <button id="submit" type="button" hidden>确认 12 张都有落日景象并提交排序<span class="translation" lang="en">Confirm all 12 show sunset scenes and submit ranking</span></button>
+  </div>
+</footer>
+<dialog id="zoom"><button id="closeZoom" type="button">关闭<span class="translation" lang="en">Close</span></button><img id="zoomImage" alt="放大的待排序图片 / Enlarged photo"></dialog>
+<script>
+"use strict";
+const byId=id=>document.getElementById(id);
+const grid=byId("grid"), submit=byId("submit"), undo=byId("undo"), notice=byId("notice");
+const token=decodeURIComponent(location.hash.slice(1));
+const headers={Authorization:"Bearer "+token};
+const photos=new Map();
+let state=null, busy=false, dragging=null;
+const errorTranslations={
+  "请使用分配给你的邀请链接。":"Please use your assigned invitation link.",
+  "找不到页面。":"The page could not be found.",
+  "图片不可用。":"The photo is unavailable.",
+  "请求数据无效。":"The request data is invalid.",
+  "图片读取失败，可以重新加载页面。":"The photo could not load. Please reload the page.",
+  "当前图片池没有更多你未看过的图片。请让组织者补充图片。":"You have seen all available photos. Please ask the organizer for more.",
+  "进度已在其他窗口更新，请刷新后继续。":"Your progress was updated in another window. Please refresh to continue.",
+  "这张图片已不在本组。":"This photo is no longer in the group.",
+  "请为本组 12 张图片提供完整排序。":"Please rank all 12 photos in this group.",
+  "无法识别的操作。":"The action was not recognized.",
+  "没有可撤回的操作。":"There is no action to undo.",
+};
+function bilingual(element, chinese, english){
+  element.textContent=chinese;
+  if(!english)return;
+  const translation=document.createElement("span");
+  translation.lang="en";translation.className="translation";translation.textContent=english;
+  element.append(translation);
+}
+function message(chinese, english="", error=false){
+  bilingual(notice,chinese,english);notice.classList.toggle("error",error);
+}
+function showError(error){
+  const english=errorTranslations[error.message];
+  if(english)message(error.message,english,true);
+  else message("操作失败，请重试。","The action failed. Please try again.",true);
+}
+async function api(path, options={}){
+  const response=await fetch(path,{...options,headers:{...headers,...options.headers}});
+  const data=await response.json();
+  if(!response.ok)throw Object.assign(new Error(data.error),{status:response.status});
+  return data;
+}
+function imageUrl(id){
+  if(!photos.has(id)){
+    photos.set(id,fetch("/api/image/"+id,{headers}).then(response=>{
+      if(!response.ok)throw Error("图片读取失败，可以重新加载页面。");
+      return response.blob();
+    }).then(blob=>URL.createObjectURL(blob)));
+  }
+  return photos.get(id);
+}
+function button(text, css, handle){
+  const el=document.createElement("button");
+  el.type="button";el.textContent=text;el.className=css;el.onclick=handle;return el;
+}
+function render(){
+  grid.replaceChildren();
+  const progress=byId("progress");
+  if(state.round)bilingual(progress,`第 ${state.number} / ${state.total} 组`,`Group ${state.number} of ${state.total}`);
+  else bilingual(progress,`已完成 ${state.complete} / ${state.total} 组`,`${state.complete} of ${state.total} groups completed`);
+  submit.hidden=!state.round;
+  undo.hidden=!state.round&&!state.can_undo;
+  undo.disabled=!state.can_undo;
+  byId("instruction").hidden=!state.round;
+  if(!state.round){message("四组排序已保存。谢谢参与。","All four rankings are saved. Thank you for participating.");return;}
+  for(const [index,id] of state.images.entries()){
+    const card=document.createElement("article");
+    card.className="card";card.dataset.id=id;
+    const pic=document.createElement("img");
+    pic.alt=`第 ${index+1} 张 / Photo ${index+1}`;pic.draggable=false;
+    const preview=button("", "preview", async ()=>{
+      try{byId("zoomImage").src=await imageUrl(id);byId("zoom").showModal();}
+      catch(error){showError(error);}
+    });
+    preview.setAttribute("aria-label",`放大第 ${index+1} 张图片 / Enlarge photo ${index+1}`);
+    preview.append(pic);card.append(preview);
+    imageUrl(id).then(url=>{pic.src=url;}).catch(error=>showError(error));
+    const tools=document.createElement("div");tools.className="tools";
+    const handle=button(String(index+1),"handle");
+    handle.draggable=true;
+    handle.setAttribute("aria-label",`拖动序号 ${index+1} 调整顺序 / Drag rank ${index+1} to reorder.`);
+    handle.addEventListener("keydown",event=>{
+      const offsets={ArrowLeft:-1,ArrowRight:1,ArrowUp:-4,ArrowDown:4};
+      const delta=offsets[event.key];
+      if(delta===undefined || busy)return;
+      event.preventDefault();
+      const to=index+delta;
+      if(to>=0 && to<state.images.length)move(index,to,id);
+    });
+    handle.addEventListener("dragstart",event=>{
+      if(busy){event.preventDefault();return;}
+      dragging=index;card.classList.add("moving");
+      event.dataTransfer.effectAllowed="move";
+      event.dataTransfer.setData("text/plain",String(id));
+    });
+    handle.addEventListener("dragend",()=>{
+      dragging=null;card.classList.remove("moving");
+      grid.querySelectorAll(".target").forEach(el=>el.classList.remove("target"));
+    });
+    card.addEventListener("dragover",event=>{
+      if(dragging===null || busy)return;
+      event.preventDefault();card.classList.add("target");
+    });
+    card.addEventListener("dragleave",event=>{
+      if(!card.contains(event.relatedTarget))card.classList.remove("target");
+    });
+    card.addEventListener("drop",event=>{
+      if(dragging===null || busy)return;
+      event.preventDefault();card.classList.remove("target");
+      const from=dragging;dragging=null;
+      if(from!==index)move(from,index,id);
+    });
+    const exclude=button("","decision",()=>send("no_sunset",{image:id}));
+    bilingual(exclude,"无落日景象/离日落时刻太远/遮挡过多无法排序","No sunset scene / Too far from sunset / Too obscured to rank");
+    tools.append(handle,exclude);
+    card.append(tools);grid.append(card);
+  }
+}
+function move(from,to,id){
+  const order=state.images.slice();const item=order.splice(from,1)[0];order.splice(to,0,item);
+  send("reorder",{order},item);
+}
+async function send(action, detail={}, focus){
+  if(busy||!state||(action==="undo"?!state.can_undo:!state.round))return;
+  busy=true;submit.disabled=true;undo.disabled=true;
+  grid.querySelectorAll("button").forEach(btn=>btn.disabled=true);
+  message("正在保存…","Saving…");
+  try{
+    const response=await api("/api/action",{
+      method:"POST",headers:{"Content-Type":"application/json"},
+      body:JSON.stringify({action,round:state.round,revision:state.revision,...detail})
+    });
+    state=response.advance?await api("/api/state"):response;
+    message("");
+    render();
+    if(action==="undo"){
+      if(state.can_undo)message("已撤回一步，可继续撤回。","Last action undone. You can undo another step.");
+      else message("已撤回一步。","Last action undone.");
+    }
+    if(focus!==undefined)grid.querySelector('[data-id="'+focus+'"] .handle')?.focus();
+  }catch(error){
+    if(error.status===409){
+      try{state=await api("/api/state");render();}catch{}
+    }
+    showError(error);
+  }finally{
+    busy=false;submit.disabled=false;undo.disabled=!state?.can_undo;
+    grid.querySelectorAll("button").forEach(btn=>btn.disabled=false);
+  }
+}
+submit.onclick=()=>send("complete",{order:state.images});
+undo.onclick=()=>send("undo");
+byId("closeZoom").onclick=()=>byId("zoom").close();
+if(token)api("/api/state").then(data=>{state=data;render();}).catch(e=>showError(e));
+else message("请使用组织者发给你的邀请链接。","Please open the invitation link from the organizer.");
+</script>
+</body></html>

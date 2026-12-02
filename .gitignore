@@ -13,18 +13,24 @@ __pycache__/
 *.joblib
 *.safetensors
 *.zip
-/filter/preprocess/results/
-/filter/model/embedding/encoder/
-/filter/model/embedding/local_deps/
-/filter/model/routing_v2/
-/filter/model/routing_cv/
-/filter/model/evaluation.json
-/filter/model/first_evaluation.json
-/filter/model/fresh_evaluation.json
-/filter/model/regression_evaluation.json
-/filter/model/embedding/comparison.json
-/filter/teacher/teacher_review_report.md
-/filter/teacher/*.bak
+/former/filter/preprocess/results/
+/former/filter/model/assets/
+/former/filter/model/archive/
+/former/filter/model/runs/
+/former/filter/teacher/teacher_review_report.md
+/former/filter/teacher/*.bak
 
 # Public administrative aliases used by the preprocessing script
-!/filter/preprocess/data/country_aliases.csv
+!/former/filter/preprocess/data/country_aliases.csv
+
+# Archived date-rule outputs
+/former/step2_before_weekday_now/
+/former/step2_before_association_update/
+/former/step2_before_range_merge/
+
+# Local launchers, credentials, and separate crawler repository
+/former/api_test.py
+/search/run_search_monthly_158.sh
+/search/run_search_monthly_189.sh
+/search/run_search_monthly_zzq.sh
+/crawl_before_and_after/

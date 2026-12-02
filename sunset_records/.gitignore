@@ -1,0 +1,23 @@
+/step1_results/
+/step1_rerun*/
+
+/preprocess/results*/
+/model/assets/
+/model/archive/
+/model/runs/
+/teacher/teacher_review_report.md
+/teacher/*.bak
+
+# Public administrative aliases used by the preprocessing script
+!/preprocess/data/country_aliases.csv
+
+/step2_results/
+/step2_rerun*/
+/step3_results/
+/step3_rerun*/
+/step3_before_postsunset_2h/
+
+/step4_results/
+/step4_rerun*/
+
+/step5_results/

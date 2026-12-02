@@ -28,7 +28,8 @@ try:
 except (ValueError, OverflowError):
     raise SystemExit('年份或月份无效，例如 python search.py 2026 09')
 yyyy, mm = f'{YEAR:04d}', f'{MONTH:02d}'
-OUTPUT_FILE = f'weibo_results/{yyyy}/weibo_results_{yyyy}{mm}.csv'
+SCRIPT_DIR = os.path.dirname(os.path.realpath(__file__))
+OUTPUT_FILE = os.path.join(SCRIPT_DIR, 'weibo_results', yyyy, f'weibo_results_{yyyy}{mm}.csv')
 SLICE_HOURS = int(os.getenv('WEIBO_SLICE_HOURS', '1'))
 MAX_PAGES = int(os.getenv('WEIBO_MAX_PAGES', '500'))
 MIN_DELAY = float(os.getenv('WEIBO_MIN_DELAY', '2'))
